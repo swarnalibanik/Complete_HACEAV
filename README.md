@@ -19,8 +19,8 @@ This repository contains the experimental source code for:
 │   │   ├── proposed_method/
 │   │   │   └── videocon_AL_v1.py            <-- HACEAV active learning pipeline
 │   │   └── baselines/
-│   │       ├── Generalized/                 <-- FAS_LOSO.py, GPS_Generalized.py, OPS_opportunistic.py
-│   │       ├── Personalized/                <-- MREAS.py, PAS.py, RAS.py, RAS2.py, REAS_Retrospective.py
+│   │       ├── Generalized/                 <-- FAS.py, GAS.py, OAS.py
+│   │       ├── Personalized/                <-- MREAS.py, PAS.py, RAS.py,ReAS.py
 │   │       └── Human_Centered_AI/           <-- FHAS-Active_learning.py, RNN_GRU_CNN_Active_learning.py
 │   ├── table_5_feature_ablations/           <-- Table 5: Feature Modality Ablation (Section 6.2.5)
 │   │   └── ablations.py
@@ -33,8 +33,8 @@ This repository contains the experimental source code for:
     │   ├── proposed_method/
     │   │   └── run_online_haceav.py         <-- Full Study II HACEAV pipeline (Least-Confidence, θ = 0.80)
     │   └── baselines/
-    │       ├── Generalized/                 <-- FAS_LOSO.py, GPS_Generalized.py, OPS_opportunistic.py, OPS_codes/
-    │       ├── Personalized/                <-- MREAS.py, PAS.py, RAS.py, REAS_Retrospective.py
+    │       ├── Generalized/                 <-- FAS.py, GAS.py, OAS.py, OAS_codes/
+    │       ├── Personalized/                <-- MREAS.py, PAS.py, RAS.py, ReAS.py
     │       └── Human_Centered_AI/           <-- FHAS-Active_learning.py, RNN_GRU_CNN_Active_learning.py
     └── querying_strategy_comparison/        <-- Study II Querying Strategy Ablations
         ├── train_base_model.py              <-- Base LSTM(50) training on 30 non-Study-II participants
@@ -62,8 +62,8 @@ Study I evaluates 42 participants under a chronological three-stage per-particip
 
 ### A. Table 4: Main Comparison (`offline/table_4_main_comparison/`)
 * **Proposed Method (HACEAV):** `proposed_method/videocon_AL_v1.py`
-* **Generalized Baselines (LOSO on Videos 7–8):** `baselines/Generalized/FAS_LOSO.py`, `GPS_Generalized.py`, `OPS_opportunistic.py`
-* **Personalized Baselines (Trained on Videos 1–6, tested on Videos 7–8):** `baselines/Personalized/RAS.py`, `MREAS.py`, `PAS.py`, `REAS_Retrospective.py`
+* **Generalized Baselines (LOSO on Videos 7–8):** `baselines/Generalized/FAS_LOSO.py`, `GAS.py`, `OAS.py`
+* **Personalized Baselines (Trained on Videos 1–6, tested on Videos 7–8):** `baselines/Personalized/RAS.py`, `MREAS.py`, `PAS.py`, `ReAS.py`
 * **Human-AI Collaborative Baselines:** `baselines/Human_Centered_AI/FHAS-Active_learning.py`, `RNN_GRU_CNN_Active_learning.py`
 
 ### B. Table 5: Feature Ablations (`offline/table_5_feature_ablations/`)

@@ -2,9 +2,6 @@
 
 This repository contains the experimental source code for:
 **"HACEAV: Human-AI Collaborative Emotion Annotation for Videos" (ACM IUI 2027)**.
-
-> **Data Availability Note:** Due to Institutional Review Board (IRB) and participant consent restrictions, no participant datasets (raw or processed CSVs) or pre-trained model files are included in this repository. All scripts contain the complete model architectures, training/evaluation pipelines, and baselines.
-
 ---
 
 ## Repository Structure

@@ -1,0 +1,12 @@
+# Core Scientific and Data Processing Packages
+numpy>=1.23.0
+pandas>=1.5.0
+scipy>=1.9.0
+scikit-learn>=1.1.0
+
+# Deep Learning Framework
+tensorflow>=2.10.0
+
+# Visualization and Plotting
+matplotlib>=3.6.0
+
